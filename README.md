@@ -1,8 +1,8 @@
 # ORBIT
 
-Med ORBIT kan du laste ned, starte og oppdatere Windows-programmer uten GitHub-konto. Først ut er [Motiv](https://github.com/davelul/motiv), som lar deg bruke en video eller GIF som skrivebordsbakgrunn.
+Med ORBIT kan du laste ned, starte og oppdatere Windows-programmer uten GitHub-konto. Først ut er [Motiv](https://github.com/nullquack/motiv), som lar deg bruke en video eller GIF som skrivebordsbakgrunn.
 
-**[Last ned Orbit.exe for Windows x64](https://github.com/davelul/launcher/releases/latest/download/Orbit.exe)** · [Alle utgivelser](https://github.com/davelul/launcher/releases)
+**[Last ned Orbit.exe for Windows x64](https://github.com/nullquack/launcher/releases/latest/download/Orbit.exe)** · [Alle utgivelser](https://github.com/nullquack/launcher/releases)
 
 ## Kom i gang
 
